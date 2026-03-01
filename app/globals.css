@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --platinum: #64748b;
+  --navy: #0f172a;
+  --action-blue: #3b82f6;
+  --glass-bg: rgba(15, 23, 42, 0.75);
+  --glass-border: rgba(148, 163, 184, 0.15);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply antialiased text-navy bg-white;
+}
+
+/* High-contrast typography */
+h1, h2, h3 {
+  @apply font-semibold tracking-tight;
+}
+
+/* Selection */
+::selection {
+  @apply bg-action-blue/20 text-navy;
+}
