@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
 import { motion } from 'framer-motion';
 
 const container = {
@@ -59,20 +60,31 @@ export function Hero() {
         </motion.div>
       </div>
 
-      {/* Right: Image placeholder */}
+      {/* Right: Image */}
       <div className="flex-1 relative min-h-[50vh] md:min-h-screen bg-navy">
         <motion.div
           initial={{ opacity: 0, scale: 0.98 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8, delay: 0.4 }}
-          className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-navy via-navy/95 to-platinum/30"
+          className="absolute inset-0"
         >
-          {/* Placeholder for high-quality clinical/gym image */}
-          <div className="w-full h-full flex items-center justify-center p-8">
-            <div className="aspect-[4/3] w-full max-w-2xl rounded-2xl bg-slate-700/40 border border-white/10 flex items-center justify-center">
-              <span className="text-slate-400 text-sm font-medium">
-                Clinical / Gym Setting Image
-              </span>
+          <div className="relative w-full h-full">
+            <Image
+              src="https://images.pexels.com/photos/3822621/pexels-photo-3822621.jpeg?auto=compress&cs=tinysrgb&w=1600&q=80"
+              alt="Physiotherapist guiding an athlete through movement in a modern rehab studio"
+              fill
+              priority
+              className="object-cover object-center opacity-90"
+            />
+            <div className="absolute inset-0 bg-gradient-to-br from-navy/80 via-navy/60 to-platinum/20" />
+
+            <div className="absolute bottom-8 left-1/2 md:left-10 md:right-auto -translate-x-1/2 md:translate-x-0 max-w-sm bg-white/10 border border-white/25 backdrop-blur-xl rounded-2xl p-4 text-white text-sm flex items-center gap-3">
+              <div className="h-9 w-9 rounded-full border border-white/40 bg-navy/40 flex items-center justify-center text-xs font-semibold">
+                1:1
+              </div>
+              <p className="leading-snug">
+                Manual therapy, movement-based rehab, and sports-specific conditioning — all in a one-on-one setting.
+              </p>
             </div>
           </div>
         </motion.div>

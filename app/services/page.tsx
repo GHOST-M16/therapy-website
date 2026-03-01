@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import { ServiceCard } from '@/components/ServiceCard';
 import { Activity, Brain, Bone, HeartPulse } from 'lucide-react';
 import { motion } from 'framer-motion';
@@ -35,6 +36,27 @@ export default function ServicesPage() {
   return (
     <main className="pt-24 md:pt-28 pb-20 md:pb-0">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="mb-12">
+          <div className="relative h-56 md:h-72 rounded-3xl overflow-hidden bg-navy">
+            <Image
+              src="https://images.pexels.com/photos/837623/pexels-photo-837623.jpeg?auto=compress&cs=tinysrgb&w=1600&q=80"
+              alt="Physiotherapist working on a patient's shoulder in a modern clinic"
+              fill
+              className="object-cover object-center opacity-85"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-navy/85 via-navy/60 to-transparent" />
+            <div className="relative z-10 h-full flex items-center px-6 md:px-10 lg:px-14">
+              <div className="max-w-xl text-white">
+                <p className="text-sm font-semibold uppercase tracking-[0.18em] text-slate-200/90">
+                  Manual Therapy · Movement Rehab · Sports Conditioning
+                </p>
+                <p className="mt-3 text-lg md:text-xl font-medium text-slate-50">
+                  Precision physiotherapy built around your body, your sport, and your surgery timeline.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}

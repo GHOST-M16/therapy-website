@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import { motion } from 'framer-motion';
 import { Star, Quote } from 'lucide-react';
 
@@ -81,6 +82,22 @@ export default function ReviewsPage() {
     <main className="pt-24 md:pt-28 pb-20 md:pb-0">
       <section className="py-16 md:py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="mb-12">
+            <div className="relative h-56 md:h-64 rounded-3xl overflow-hidden bg-navy">
+              <Image
+                src="https://images.pexels.com/photos/4506109/pexels-photo-4506109.jpeg?auto=compress&cs=tinysrgb&w=1600&q=80"
+                alt="Physiotherapist supporting a patient during gait training"
+                fill
+                className="object-cover object-center opacity-85"
+              />
+              <div className="absolute inset-0 bg-gradient-to-r from-navy/85 via-navy/60 to-transparent" />
+              <div className="relative z-10 h-full flex items-center px-6 md:px-10 lg:px-14">
+                <p className="max-w-xl text-slate-50 text-lg md:text-xl font-medium">
+                  Trusted by professional athletes, post-surgical patients, and individuals rebuilding movement after neurological events.
+                </p>
+              </div>
+            </div>
+          </div>
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
